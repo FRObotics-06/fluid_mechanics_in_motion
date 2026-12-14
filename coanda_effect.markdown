@@ -104,13 +104,16 @@ Students should fill out this table with their recorded height as well as the st
 
 ## **Math Questions:**
 
-1. A micro air pump delivers air ($\rho = 1.20\text{ kg/m}^3$) at $\dot{Q} = 3.6\text{ L/min}$ through a converging nozzle with an inlet diameter $D_1 = 12\text{ mm}$ and exit diameter $D_2 = 3.5\text{ mm}$. Using Continuity and Bernoulli's equation, calculate the inlet velocity $v_1$, exit velocity $v_2$, and the gauge pressure $P_{1,\text{gauge}}$ at the nozzle inlet (assuming atmospheric pressure $P_2 = P_{\text{atm}}$ at the exit).
+1. A micro air pump delivers air ($\rho = 1.20\text{ kg/m}^3$) at $\dot{Q} = 3.6\text{ L/min}$ through a converging nozzle with an inlet diameter $D_1 = 12\text{ mm}$ and exit diameter $D_2 = 3.5\text{ mm}$. Using Conservation of Mass and Bernoulli's equation, calculate the inlet velocity $v_1$, exit velocity $v_2$, and the gauge pressure $P_{1,\text{gauge}}$ at the nozzle inlet (assuming atmospheric pressure $P_2 = P_{\text{atm}}$ at the exit).
 
   <details>
   <summary>Answer</summary>
    $\dot{Q} = \frac{3.6\text{ L/min}}{60 \times 1000} = 6.0 \times 10^{-5}\text{ m}^3/\text{s}$
+     
    $A_1 = \frac{\pi}{4}(0.012\text{ m})^2 = 1.131 \times 10^{-4}\text{ m}^2 \implies v_1 = \frac{\dot{Q}}{A_1} = \mathbf{0.531\text{ m/s}}$
+   
    $A_2 = \frac{\pi}{4}(0.0035\text{ m})^2 = 9.621 \times 10^{-6}\text{ m}^2 \implies v_2 = \frac{\dot{Q}}{A_2} = \mathbf{6.24\text{ m/s}}$
+   
    $P_{1,\text{gauge}} = P_1 - P_2 = \frac{1}{2}\rho\left(v_2^2 - v_1^2\right) = \frac{1}{2}(1.20)\left(6.24^2 - 0.531^2\right) = \mathbf{23.2\text{ Pa}}$
    </details>
 
@@ -121,7 +124,9 @@ Students should fill out this table with their recorded height as well as the st
   <details>
   <summary>Answer</summary>   
    $A_{\text{proj}} = \frac{\pi}{4}(0.040\text{ m})^2 = 1.257 \times 10^{-3}\text{ m}^2$
+     
    $\Delta P_{\text{support}} = \frac{W}{A_{\text{proj}}} = \frac{0.0265\text{ N}}{1.257 \times 10^{-3}\text{ m}^2} = \mathbf{21.1\text{ Pa}}$
+   
    $\Delta P_{\text{support}} = \frac{1}{2}\rho v_{\text{local}}^2 \implies 21.1 = \frac{1}{2}(1.20)v_{\text{local}}^2 \implies v_{\text{local}} = \sqrt{\frac{2(21.1)}{1.20}} = \mathbf{5.93\text{ m/s}}$
   </details>
 
@@ -132,7 +137,9 @@ Students should fill out this table with their recorded height as well as the st
   <details>
   <summary>Answer</summary>   
    $\Delta P_{\text{lateral}} = \frac{1}{2}\rho v_{\text{jet}}^2 = \frac{1}{2}(1.20)(6.24)^2 = \mathbf{23.3\text{ Pa}}$
+     
    $F_{\text{restoring}} = \Delta P_{\text{lateral}} \cdot A_{\text{eff}} = (23.3\text{ Pa})(8.0 \times 10^{-4}\text{ m}^2) = \mathbf{0.0186\text{ N}}$
+   
    $\sin\theta_{\text{max}} = \frac{F_{\text{restoring}}}{W} = \frac{0.0186\text{ N}}{0.0265\text{ N}} = 0.702 \implies \theta_{\text{max}} = \arcsin(0.702) = \mathbf{44.6^\circ}$
   </details>
 
@@ -153,7 +160,7 @@ Students should fill out this table with their recorded height as well as the st
 
   <details>
   <summary>Answer</summary>
-   Because air has a very low density ($\rho \approx 1.20\text{ kg/m}^3$) and the vertical height changes across the nozzle and ball are only a few centimeters ($\Delta z \approx 0.04\text{ m}$), the hydrostatic pressure change $\rho g \Delta z \approx 0.47\text{ Pa}$ is tiny compared to the dynamic pressure $\frac{1}{2}\rho v^2 \approx 23\text{ Pa}$.
+   Because air has a very low density ($\rho \approx 1.20\text{ kg/m}^3$) and the vertical height changes across the nozzle and ball are only a few centimeters ($\Delta z \approx 0.04\text{ m}$), the hydrostatic pressure change $\rho g \Delta z \approx 0.47\text{ Pa}$ is tiny compared to the dynamic pressure $\frac{1}{2}\rho v^2 \approx 546\text{ Pa}$.
   </details>
 
 ***
@@ -169,7 +176,7 @@ Students should fill out this table with their recorded height as well as the st
 
 ## **Conclusion:**
 
-This project demonstrates the Coanda Effect and aerodynamic jet levitation through Bernoulli's equation using a compact micro air pump, a 3D-printed converging nozzle, and a ping-pong ball. By applying Bernoulli's pressure-velocity relationship to nozzle acceleration, vertical stagnation support, and lateral low-pressure centering, students can predict hovering velocity and the critical tilt angle ($\theta_{\text{max}} \approx 45^\circ$). The low build cost ($\sim \$10.50$), open-access CAD files, and step-by-step Bernoulli derivations provide an accessible fluid mechanics clinic demonstration.
+This project demonstrates the Coanda Effect and aerodynamic jet levitation through Bernoulli's equation using a small air pump, a 3D-printed converging nozzle, and a ping-pong ball. By applying Bernoulli's pressure-velocity relationship to nozzle acceleration, vertical stagnation support, and lateral low-pressure centering, students can predict hovering velocity and the critical tilt angle ($\theta_{\text{max}} \approx 45^\circ$). 
 
 ***
 
