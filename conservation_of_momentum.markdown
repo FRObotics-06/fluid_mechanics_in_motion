@@ -68,12 +68,11 @@ $$ F_{\text{jet}} = F_{\text{spring}} \implies \rho A_j v_j^2 (1 - \cos\theta) =
 ## Experiment Results
 
 ### Test Parameters:
-* **Nozzle Exit Diameter ($D_j$):** $15 \text{ mm}$ ($A_j = 1 \times 10^{-5} \text{ m}^2$)
+* **Nozzle Exit Diameter ($D_j$):** $15 \text{ mm}$ ($A_j = 176.715 \text{mm}^2$)
 * **Air Density ($\rho_{\text{air}}$):** $1.2 \text{ kg/m}^3$
 * **Volumetric Flow Rate ($\dot{Q}$):** $320 \text{ L/min} = 0.005738 \text{ m}^3/\text{s}$
 * **Jet Exit Velocity ($v_j$):** $30.18 \text{ m/s}$
 * **Mass Flow Rate ($\dot{m}$):** $0.0064 \text{ kg/s}$
-* **Spring Constant ($k$):** $1 \text{ N/m}$
 
 ### Summary Data Table:
 Students should use this table to fill in their experimental results
