@@ -22,13 +22,13 @@ When a high-velocity air jet attaches to the curved surface of a ping-pong ball 
 ***
 
 ## Project Description:
-To demonstrate the Coanda Effect and Bernoulli's principle, we designed a compact, desk-friendly apparatus utilizing a low-voltage DC micro air pump, a 3D-printed converging nozzle, a pivoting protractor stand, and a standard ping-pong ball.
+To demonstrate the Coanda Effect and Bernoulli's principle, we designed a compact, desk-friendly project utilizing a mattress air pump, a 3D-printed converging nozzle, and a standard ping-pong ball.
 
-The micro air pump feeds air through flexible silicone tubing into a smooth converging nozzle ($D_{\text{inlet}} = 12\text{ mm} \rightarrow D_{\text{exit}} = 3.5\text{ mm}$), accelerating the flow into a steady upward jet. The nozzle is mounted on a 3D-printed pivoting base equipped with an angle indicator ($0^\circ\text{ to }60^\circ$) and thumb-screw detent pin, allowing students to tilt the nozzle systematically and measure the critical tilt angle ($\theta_{\text{max}}$) before the ball drops.
+The air pump feeds air through a smooth converging nozzle ($D_{\text{inlet}} = 30\text{ mm} \rightarrow D_{\text{exit}} = 15\text{ mm}$), accelerating the flow into a steady upward jet. 
 
-All governing relationships for the apparatus are derived directly from Continuity and Bernoulli's equation:
+All governing relationships for the apparatus are derived directly from Conservation of Mass and Bernoulli's equation:
 
-1. **Nozzle Acceleration (Continuity & Bernoulli's Equation):**
+1. **Nozzle Acceleration (Conservation of Mass & Bernoulli's Equation):**
    As the cross-sectional area narrows from inlet ($1$) to exit ($2$), velocity increases ($\dot{Q} = A_1 v_1 = A_2 v_2$), and Bernoulli's equation gives the pressure drop driving the jet:
 
 $$P_1 - P_2 = \frac{1}{2}\rho \left(v_2^2 - v_1^2\right)$$
@@ -54,21 +54,14 @@ $$\sin\theta_{\text{max}} = \frac{F_{\text{restoring, max}}}{W} = \frac{\left(\f
 
 ***
 
-**Video of Final Project**
-
-*(Demonstration video showcasing air pump operation, measuring levitation height at 0° vertical alignment, tilting the nozzle to observe Coanda surface attachment, and finding the maximum tilt angle before the ball drops.)*
-
-***
 
 **Bill of Materials**
 
-| Item | Quantity (Required) | Image of Part | Link | Price |
-| ---- | :-----------------: | :-----------: | ---- | :---: |
-| DC Micro Air Pump (5V/12V DC, 3–5 L/min) | 1 | | [Part](#) | $6.00 |
-| 3D-Printed Nozzle & Pivoting Protractor Base | 1 set | | [Part](#) | $2.50 |
-| Flexible Silicone Tubing (6mm ID, 1m) | 1 | | [Part](#) | $1.50 |
-| Standard Ping-Pong Balls ($m \approx 2.7\text{ g}$, $D = 40\text{ mm}$) | 1 pack | | [Part](#) | $0.50 |
-| **Total Price** | | | | **$10.50** |
+| Item | Quantity (Required) | Link | Price |
+| ---- | :-----------------: | ---- | :---: |
+| Air Pump | 1 |  [Part](https://www.amazon.com/Electric-Quick-Fill-Inflatables-AC110-120V-Inflatable/dp/B0BZ7ZBB53/ref=sr_1_8?crid=35DNOHCV1SSS4&dib=eyJ2IjoiMSJ9.xr26OhlKqLAOy9Z_x3cKoX2ftmZ8HqJZyJdFT5bHkvMHwu0kzLgL0YOG_oWstdROD1jhwRSgcRURQ4YFuJqWrtLVNu8d6GntTSIjusVxrn8cj2BmkJwxzuCAsq8WV9qxkLSrG9yXebQAXnpE90nsm9I9YFSUJAH4-dEYcN5_CLiAXJYndeRZ2XcaO970PD3KjCOXa3gKHTO5os3xdvKVcE9uq4dlpobL50nNxk3sh5Vu20Gft6KNqGTQ9Qlu-irTXAepG6PF4MEqTKGN-Lt6TzpQl8xopTQ-7liGEb8yr6c.0Ki0_ArPwEa5rixmw-08xRYJmn6XfaIDE_39GjMJwEA&dib_tag=se&keywords=air%2Bmattress%2Bpump&qid=1776973504&sprefix=air%2Bmattress%2Bpump%2Caps%2C171&sr=8-8&th=1) | $8.98 |
+| Standard Ping-Pong Balls | 1 pack | [Part](https://www.amazon.com/Tennis-Elasticity-Outdoor-Accessories-Durability/dp/B0CPSXYXBD/ref=sr_1_4?crid=27JVIW7PW6CPL&dib=eyJ2IjoiMSJ9.OUMBIlJKbv_-42qKX0m_sfcSEa1M_Ezp_7i99Q1soVVvxPd3hNUsyqv6U7WKTR-umq8yEhDU0WSFFb4u_5tGSM3bdA0bwfORFCDP86Go3GM8ocxAwz5McVbiWic9Mt5Nws-J6GurbUYRx9_1tIoFZ2eGDDPUQa8sD9sBeRg6F5saNZwnPcDGNvSdh1WP0kCzC6w5ktxn7D_J7_KYm6Z_UFEE4XGYIrOBewuPpoz7BaL02NQHisDIz3s1jDKx6t7UAs5NbQle5T-IHgEOUfJV3uacxUhC5bqh_o5HanV2j40.u_M5R-qRzeCOB6LgfIRGHm0IzmuAmE1MZU-YDK6Dv3w&dib_tag=se&keywords=ping+pong+balls&qid=1797242875&sprefix=ping+pong+balls%2Caps%2C154&sr=8-4) | $1.29 |
+| **Total Price** | | | **$10.50** |
 
 ***
 
@@ -76,42 +69,34 @@ $$\sin\theta_{\text{max}} = \frac{F_{\text{restoring, max}}}{W} = \frac{\left(\f
 
 | Part Name | Quantity Needed |
 | --------- | :-------------: |
-| Pivoting Protractor Base | 1 |
-| Converging Nozzle Body | 1 |
-| Hose Barb Adapter (6mm ID) | 1 |
-| Angle Pointer & Thumb-Screw Detent Pin | 1 |
-| Zip File for All CAD Parts | 1 |
-
-*All parts were modeled in SolidWorks and prepared for FDM 3D printing in PLA/PETG.*
+| Converging Nozzle | 1 |
 
 ## Construction / Assembly Details:
-1. Print the 3D-printed protractor base, nozzle body, and hose barb adapter.
-2. Insert the hose barb adapter into the bottom inlet of the converging nozzle body.
-3. Attach the nozzle body to the pivoting protractor arm using an M4 bolt and thumb-screw detent pin.
-4. Press-fit the flexible silicone tubing onto the barbed fitting and connect the opposite end to the DC micro air pump outlet.
-5. Place the assembly on a flat desk, zero the angle indicator at $0^\circ$ (vertical), and connect the air pump to a 5V/12V power source.
-6. Place the ping-pong ball directly above the nozzle orifice to initiate stable levitation.
+1. Print the 3D-printed nozzle.
+2. Attach the nozzle to the air pump.
+3. Place the ping-pong ball directly above the nozzle orifice to initiate stable levitation.
 
 ***
 
 ## Experiment Results
 
 ### Test Parameters:
-* **Air Flow Rate ($\dot{Q}$):** $3.6\text{ L/min} = 6.0 \times 10^{-5}\text{ m}^3/\text{s}$
-* **Nozzle Inlet / Exit Diameter:** $D_1 = 12\text{ mm}$, $D_2 = 3.5\text{ mm}$ ($A_2 = 9.621 \times 10^{-6}\text{ m}^2$)
+* **Air Flow Rate ($\dot{Q}$):** $320\text{ L/min} = 0.0053\text{ m}^3/\text{s}$
+* **Nozzle Inlet / Exit Diameter:** $D_1 = 30\text{ mm}$, $D_2 = 15\text{ mm}$ ($A_2 = 176.715\text{ mm}^2$)
 * **Air Density ($\rho_{\text{air}}$):** $1.20\text{ kg/m}^3$
-* **Ping-Pong Ball Mass ($m_{\text{ball}}$):** $2.70\text{ g} = 0.0027\text{ kg}$ ($W = 0.0265\text{ N}$)
-* **Ping-Pong Ball Diameter ($D_{\text{ball}}$):** $40\text{ mm} = 0.040\text{ m}$ ($A_{\text{proj}} = 1.257 \times 10^{-3}\text{ m}^2$)
+* **Ping-Pong Ball Mass ($m_{\text{ball}}$):** $20\text{ g} = 0.0020\text{ kg}$ ($W = 0.024\text{ N}$)
+* **Ping-Pong Ball Diameter ($D_{\text{ball}}$):** $40\text{ mm}$ ($A_{\text{proj}} = 1257 \text{ mm}^2$)
 
 ### Summary Data Table:
+Students should fill out this table with their recorded height as well as the state of the ball, whether it is stably floating, oscillating rapidly, or falling
 
 | Test Case | Nozzle Angle ($\theta$) | Jet Exit Velocity ($v_2$) | Hovering Height ($z$) | Bernoulli Dynamic Pressure ($\frac{1}{2}\rho v_2^2$) | Levitation State |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | 0° (Vertical) | 6.24 m/s | 35 mm | 23.3 Pa | Stable Vertical Hover |
-| 2 | 15° Tilt | 6.24 m/s | 32 mm | 23.3 Pa | Stable Coanda Attachment |
-| 3 | 30° Tilt | 6.24 m/s | 26 mm | 23.3 Pa | Stable Inclined Levitation |
-| 4 | 45° Tilt (Critical) | 6.24 m/s | 18 mm | 23.3 Pa | Marginal Stability / Oscillating |
-| 5 | 50° Tilt | 6.24 m/s | 0 mm (Dropped) | 23.3 Pa | Detached / Gravity Failure |
+| 1 | 0° (Vertical) | 30.18 m/s | ___ mm | 546.5 Pa | ______________ |
+| 2 | 15° Tilt | 30.18 m/s | ____ mm | 546.5 Pa | ______________ |
+| 3 | 30° Tilt | 30.18 m/s | ____ mm | 546.5 Pa | ______________ |
+| 4 | 45° Tilt | 30.18 m/s | ____ mm | 546.5 Pa | ______________ |
+| 5 | 50° Tilt | 30.18 m/s | ____ mm | 546.5 Pa | ______________ |
 
 ***
 
@@ -121,29 +106,35 @@ $$\sin\theta_{\text{max}} = \frac{F_{\text{restoring, max}}}{W} = \frac{\left(\f
 
 1. A micro air pump delivers air ($\rho = 1.20\text{ kg/m}^3$) at $\dot{Q} = 3.6\text{ L/min}$ through a converging nozzle with an inlet diameter $D_1 = 12\text{ mm}$ and exit diameter $D_2 = 3.5\text{ mm}$. Using Continuity and Bernoulli's equation, calculate the inlet velocity $v_1$, exit velocity $v_2$, and the gauge pressure $P_{1,\text{gauge}}$ at the nozzle inlet (assuming atmospheric pressure $P_2 = P_{\text{atm}}$ at the exit).
 
-   **Answer:**
-   $$ \dot{Q} = \frac{3.6\text{ L/min}}{60 \times 1000} = 6.0 \times 10^{-5}\text{ m}^3/\text{s} $$
-   $$ A_1 = \frac{\pi}{4}(0.012\text{ m})^2 = 1.131 \times 10^{-4}\text{ m}^2 \implies v_1 = \frac{\dot{Q}}{A_1} = \mathbf{0.531\text{ m/s}} $$
-   $$ A_2 = \frac{\pi}{4}(0.0035\text{ m})^2 = 9.621 \times 10^{-6}\text{ m}^2 \implies v_2 = \frac{\dot{Q}}{A_2} = \mathbf{6.24\text{ m/s}} $$
-   $$ P_{1,\text{gauge}} = P_1 - P_2 = \frac{1}{2}\rho\left(v_2^2 - v_1^2\right) = \frac{1}{2}(1.20)\left(6.24^2 - 0.531^2\right) = \mathbf{23.2\text{ Pa}} $$
+  <details>
+  <summary>Answer</summary>
+   $\dot{Q} = \frac{3.6\text{ L/min}}{60 \times 1000} = 6.0 \times 10^{-5}\text{ m}^3/\text{s}$
+   $A_1 = \frac{\pi}{4}(0.012\text{ m})^2 = 1.131 \times 10^{-4}\text{ m}^2 \implies v_1 = \frac{\dot{Q}}{A_1} = \mathbf{0.531\text{ m/s}}$
+   $A_2 = \frac{\pi}{4}(0.0035\text{ m})^2 = 9.621 \times 10^{-6}\text{ m}^2 \implies v_2 = \frac{\dot{Q}}{A_2} = \mathbf{6.24\text{ m/s}}$
+   $P_{1,\text{gauge}} = P_1 - P_2 = \frac{1}{2}\rho\left(v_2^2 - v_1^2\right) = \frac{1}{2}(1.20)\left(6.24^2 - 0.531^2\right) = \mathbf{23.2\text{ Pa}}$
+   </details>
 
 ***
 
 2. At vertical alignment ($\theta = 0^\circ$), a ping-pong ball ($m = 2.70\text{ g}$, $D = 40\text{ mm}$) hovers in equilibrium when the Bernoulli stagnation pressure beneath the ball balances its weight ($W = m g = 0.0265\text{ N}$). Using Bernoulli's equation ($\Delta P = \frac{1}{2}\rho v_{\text{local}}^2$), compute the required pressure difference $\Delta P_{\text{support}}$ and local air velocity $v_{\text{local}}$ at the hovering height.
 
-   **Answer:**
-   $$ A_{\text{proj}} = \frac{\pi}{4}(0.040\text{ m})^2 = 1.257 \times 10^{-3}\text{ m}^2 $$
-   $$ \Delta P_{\text{support}} = \frac{W}{A_{\text{proj}}} = \frac{0.0265\text{ N}}{1.257 \times 10^{-3}\text{ m}^2} = \mathbf{21.1\text{ Pa}} $$
-   $$ \Delta P_{\text{support}} = \frac{1}{2}\rho v_{\text{local}}^2 \implies 21.1 = \frac{1}{2}(1.20)v_{\text{local}}^2 \implies v_{\text{local}} = \sqrt{\frac{2(21.1)}{1.20}} = \mathbf{5.93\text{ m/s}} $$
+  <details>
+  <summary>Answer</summary>   
+   $A_{\text{proj}} = \frac{\pi}{4}(0.040\text{ m})^2 = 1.257 \times 10^{-3}\text{ m}^2$
+   $\Delta P_{\text{support}} = \frac{W}{A_{\text{proj}}} = \frac{0.0265\text{ N}}{1.257 \times 10^{-3}\text{ m}^2} = \mathbf{21.1\text{ Pa}}$
+   $\Delta P_{\text{support}} = \frac{1}{2}\rho v_{\text{local}}^2 \implies 21.1 = \frac{1}{2}(1.20)v_{\text{local}}^2 \implies v_{\text{local}} = \sqrt{\frac{2(21.1)}{1.20}} = \mathbf{5.93\text{ m/s}}$
+  </details>
 
 ***
 
 3. When the nozzle is tilted, the air jet ($v_{\text{jet}} = 6.24\text{ m/s}$, $\rho = 1.20\text{ kg/m}^3$) creates a Bernoulli pressure drop relative to still ambient air ($\Delta P_{\text{lateral}} = \frac{1}{2}\rho v_{\text{jet}}^2$) across an effective lateral surface area $A_{\text{eff}} = 8.0 \times 10^{-4}\text{ m}^2$ on the ping-pong ball ($W = 0.0265\text{ N}$). Calculate the lateral restoring force $F_{\text{restoring}}$ and the maximum tilt angle $\theta_{\text{max}}$ before the ball drops.
 
-   **Answer:**
-   $$ \Delta P_{\text{lateral}} = \frac{1}{2}\rho v_{\text{jet}}^2 = \frac{1}{2}(1.20)(6.24)^2 = \mathbf{23.3\text{ Pa}} $$
-   $$ F_{\text{restoring}} = \Delta P_{\text{lateral}} \cdot A_{\text{eff}} = (23.3\text{ Pa})(8.0 \times 10^{-4}\text{ m}^2) = \mathbf{0.0186\text{ N}} $$
-   $$ \sin\theta_{\text{max}} = \frac{F_{\text{restoring}}}{W} = \frac{0.0186\text{ N}}{0.0265\text{ N}} = 0.702 \implies \theta_{\text{max}} = \arcsin(0.702) = \mathbf{44.6^\circ} $$
+  <details>
+  <summary>Answer</summary>   
+   $\Delta P_{\text{lateral}} = \frac{1}{2}\rho v_{\text{jet}}^2 = \frac{1}{2}(1.20)(6.24)^2 = \mathbf{23.3\text{ Pa}}$
+   $F_{\text{restoring}} = \Delta P_{\text{lateral}} \cdot A_{\text{eff}} = (23.3\text{ Pa})(8.0 \times 10^{-4}\text{ m}^2) = \mathbf{0.0186\text{ N}}$
+   $\sin\theta_{\text{max}} = \frac{F_{\text{restoring}}}{W} = \frac{0.0186\text{ N}}{0.0265\text{ N}} = 0.702 \implies \theta_{\text{max}} = \arcsin(0.702) = \mathbf{44.6^\circ}$
+  </details>
 
 ***
 
@@ -151,22 +142,28 @@ $$\sin\theta_{\text{max}} = \frac{F_{\text{restoring, max}}}{W} = \frac{\left(\f
 
 1. How does Bernoulli's equation explain why the ping-pong ball stays trapped inside the air stream even when the nozzle is tilted?
 
-   **Answer:**
-   According to Bernoulli's equation ($P + \frac{1}{2}\rho v^2 = \text{const}$), faster-moving fluid has lower static pressure. Because the Coanda Effect keeps the high-speed air jet attached to the curved surface of the ball, the static pressure in the jet is lower than the surrounding stationary atmospheric air ($v = 0$). Whenever the ball shifts toward the edge of the jet, the higher ambient pressure on the outside pushes it back into the low-pressure center of the stream.
+  <details>
+  <summary>Answer</summary>
+  According to Bernoulli's equation ($P + \frac{1}{2}\rho v^2 = \text{const}$), faster-moving fluid has lower static pressure. Because the Coanda Effect keeps the high-speed air jet attached to the curved surface of the ball, the static pressure in the jet is lower than the surrounding stationary atmospheric air ($v = 0$). Whenever the ball shifts toward the edge of the jet, the higher ambient pressure on the outside pushes it back into the low-pressure center of the stream.
+  </details>
 
 ***
 
 2. Why can the elevation term ($\rho g z$) in Bernoulli's equation be neglected in this air jet experiment?
 
-   **Answer:**
+  <details>
+  <summary>Answer</summary>
    Because air has a very low density ($\rho \approx 1.20\text{ kg/m}^3$) and the vertical height changes across the nozzle and ball are only a few centimeters ($\Delta z \approx 0.04\text{ m}$), the hydrostatic pressure change $\rho g \Delta z \approx 0.47\text{ Pa}$ is tiny compared to the dynamic pressure $\frac{1}{2}\rho v^2 \approx 23\text{ Pa}$.
+  </details>
 
 ***
 
 3. What happens to the hovering height and maximum tilt angle if you increase the air pump flow rate ($\dot{Q}$)?
 
-   **Answer:**
-   Increasing $\dot{Q}$ increases the jet velocity $v_2$. By Bernoulli's equation, dynamic pressure ($\frac{1}{2}\rho v^2$) increases with the square of velocity, which raises both the upward stagnation support force (allowing the ball to hover higher) and the lateral Bernoulli restoring force (allowing the nozzle to be tilted to a larger $\theta_{\text{max}}$ before the ball drops).
+  <details>
+  <summary>Answer</summary>
+  Increasing $\dot{Q}$ increases the jet velocity $v_2$. By Bernoulli's equation, dynamic pressure ($\frac{1}{2}\rho v^2$) increases with the square of velocity, which raises both the upward stagnation support force (allowing the ball to hover higher) and the lateral Bernoulli restoring force (allowing the nozzle to be tilted to a larger $\theta_{\text{max}}$ before the ball drops).
+  </details>
 
 ***
 
