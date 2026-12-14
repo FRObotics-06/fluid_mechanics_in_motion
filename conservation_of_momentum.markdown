@@ -16,7 +16,7 @@ The net force acting on a fluid control volume equals the net rate of momentum o
 ## Project Description:
 To demonstrate the Conservation of Momentum, we created a desktop Jet Impact Rig using a top-mounted spring gantry frame, a 3D-printed air nozzle, and interchangeable target surfaces. 
 
-When the DC air pump fires an upward air jet against the target plate, the fluid turns through deflection angle $\theta$. The impact force pushes the plate upward, compressing the top spring. Students measure the upward spring compression distance ($\Delta z$) along an etched millimeter scale to compute experimental force and compare it with control volume theory.
+When the air pump fires an upward air jet against the target plate, the fluid turns through deflection angle $\theta$. The impact force pushes the plate upward, compressing the top spring. Students measure the upward spring compression distance ($\Delta z$) along an etched millimeter scale to compute experimental force and compare it with control volume theory.
 
 Mathematically, the upward fluid force ($F_{\text{jet}}$) and spring reaction ($F_{\text{spring}}$) are expressed as:
 
