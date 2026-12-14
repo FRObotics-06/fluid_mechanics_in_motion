@@ -1,4 +1,4 @@
-### Fluid Dynamics: Coanda Effect and Jet Levitation
+### Fluid Dynamics: Coanda Effect and Bernoulli's Equation
 
 ***
 
