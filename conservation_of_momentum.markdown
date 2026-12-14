@@ -26,24 +26,20 @@ $$ F_{\text{spring}} = k \cdot \Delta z $$
 
 $$ F_{\text{jet}} = F_{\text{spring}} \implies \rho A_j v_j^2 (1 - \cos\theta) = k \cdot \Delta z $$
 
-***
 
-**Video of Final Project**
-
-*(Demonstration video showcasing air pump operation, swapping target surfaces, and measuring spring compression)*
+<img src="Conservation_of_Momentum_Diagram.png" width="1000"><br>
 
 ***
 
-**Bill of Materials**
+***
 
-| Item | Quantity (Required) | Image of Part | Link | Price |
-| ---- | :-----------------: | :-----------: | ---- | :---: |
-| Open Gantry Support Frame (3D Printed) | 1 | | [Part](#) | ~ |
-| Air Nozzle (3D Printed) | 1 | | [Part](#) | ~ |
-| Target Surfaces Set (Flat 90°, Flat 45°, Cup 180°) (3D Printed) | 1 set | | [Part](#) | ~ |
-| Top Calibration Spring ($k \approx 0.10 \text{ N/m}$) | 1 | | [Part](#) | ~ |
-| DC Air Pump | 1 | | [Part](#) | ~ |
-| **Total Price** | | | | **~** |
+## **Bill of Materials**
+
+| Item | Quantity | Link | Price |
+| ---- | :-----------------: | :-----------: | :---: |
+| Compression Spring Assortment | 1 | [Part](https://www.amazon.com/Dianrui-Compression-Assortment-Mechanical-K-P-051-300/dp/B0BVTDP29W/ref=sr_1_3) | $7.39 |
+| Air Pump | 1 | [Part](https://www.amazon.com/Electric-Quick-Fill-Inflatables-AC110-120V-Inflatable/dp/B0BZ7ZBB53/ref=sr_1_8?crid=35DNOHCV1SSS4&dib=eyJ2IjoiMSJ9.xr26OhlKqLAOy9Z_x3cKoX2ftmZ8HqJZyJdFT5bHkvMHwu0kzLgL0YOG_oWstdROD1jhwRSgcRURQ4YFuJqWrtLVNu8d6GntTSIjusVxrn8cj2BmkJwxzuCAsq8WV9qxkLSrG9yXebQAXnpE90nsm9I9YFSUJAH4-dEYcN5_CLiAXJYndeRZ2XcaO970PD3KjCOXa3gKHTO5os3xdvKVcE9uq4dlpobL50nNxk3sh5Vu20Gft6KNqGTQ9Qlu-irTXAepG6PF4MEqTKGN-Lt6TzpQl8xopTQ-7liGEb8yr6c.0Ki0_ArPwEa5rixmw-08xRYJmn6XfaIDE_39GjMJwEA&dib_tag=se&keywords=air%2Bmattress%2Bpump&qid=1776973504&sprefix=air%2Bmattress%2Bpump%2Caps%2C171&sr=8-8&th=1) | $8.98 |
+| **Total Price** | | | **$16.37** |
 
 ***
 
@@ -56,19 +52,16 @@ $$ F_{\text{jet}} = F_{\text{spring}} \implies \rho A_j v_j^2 (1 - \cos\theta) =
 | Flat Target Surface (90°) | 1 |
 | Angled Flat Target Surface (45°) | 1 |
 | Semi-Cricle Cup Target Surface (180°) | 1 |
-| Spring Top Mount Collar | 1 |
-| Zip File for All CAD Parts | 1 |
 
 *All 3D models were designed in CAD and prepared for 3D printing.*
 
 ## Construction / Assembly Details:
-1. Assemble the 3D-printed or laser-cut open gantry support frame.
-2. Mount the converging air nozzle at the bottom center of the frame base.
+1. Assemble the 3D-printed gantry support frame.
+2. Place the air pump at the bottom center of the frame base.
 3. Affix the low-stiffness compression spring to the top crossbar of the gantry frame.
 4. Attach the lightweight target plate (Flat 90°, Flat 45°, or Cup 180°) to the bottom of the spring.
 5. Record the static rest position ($z_0$) of the pointer on the vertical millimeter scale.
-6. Connect the DC air pump to the nozzle base using.
-7. Turn on the air pump, record the compressed pointer position ($z_{\text{active}}$), and calculate upward displacement ($\Delta z = z_{\text{active}} - z_0$).
+6. Turn on the air pump, record the compressed pointer position ($z_{\text{active}}$), and calculate upward displacement ($\Delta z = z_{\text{active}} - z_0$).
 
 ***
 
@@ -76,19 +69,20 @@ $$ F_{\text{jet}} = F_{\text{spring}} \implies \rho A_j v_j^2 (1 - \cos\theta) =
 
 ### Test Parameters:
 * **Nozzle Exit Diameter ($D_j$):** $1 \text{ mm}$ ($A_j = 1 \times 10^{-5} \text{ m}^2$)
-* **Air Density ($\rho_{\text{air}}$):** $1 \text{ kg/m}^3$
-* **Volumetric Flow Rate ($\dot{Q}$):** $1 \text{ L/min} = 1 \times 10^{-5} \text{ m}^3/\text{s}$
+* **Air Density ($\rho_{\text{air}}$):** $1.2 \text{ kg/m}^3$
+* **Volumetric Flow Rate ($\dot{Q}$):** $320 \text{ L/min} = 0.005738 \text{ m}^3/\text{s}$
 * **Jet Exit Velocity ($v_j$):** $1 \text{ m/s}$
 * **Mass Flow Rate ($\dot{m}$):** $1 \times 10^{-5} \text{ kg/s}$
 * **Spring Constant ($k$):** $1 \text{ N/m}$
 
 ### Summary Data Table:
+Students should use this table to fill in their experimental results
 
 | Case | Target Geometry | Deflection Angle ($\theta$) | $(1 - \cos\theta)$ | Theoretical Force ($F_{\text{th}}$) | Measured Compression ($\Delta z$) | Experimental Force ($F_{\text{exp}}$) | Percent Error (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Flat Plate | 90° | 1 | 1 mN | 1 mm | 1 mN | 1% |
-| 2 | Angled Plate | 45° | 1 | 1 mN | 1 mm | 1 mN | 1% |
-| 3 | Hemispherical Cup | 180° | 1 | 1 mN | 1 mm | 1 mN | 1% |
+| 1 | Flat Plate | 90° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
+| 2 | Angled Plate | 45° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
+| 3 | Hemispherical Cup | 180° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
 
 ***
 
@@ -155,4 +149,3 @@ This model demonstrates the Conservation of Linear Momentum using an upward air 
 ### References
 
 [1] Çengel, Y. A., & Cimbala, J. M. (2018). *Fluid Mechanics: Fundamentals and Applications* (4th ed.). McGraw-Hill Education.  
-[2] Fox, R. W., McDonald, A. T., & Mitchell, J. W. (2020). *Fox and McDonald's Introduction to Fluid Mechanics* (10th ed.). Wiley.  
