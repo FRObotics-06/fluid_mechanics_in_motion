@@ -68,11 +68,11 @@ $$ F_{\text{jet}} = F_{\text{spring}} \implies \rho A_j v_j^2 (1 - \cos\theta) =
 ## Experiment Results
 
 ### Test Parameters:
-* **Nozzle Exit Diameter ($D_j$):** $1 \text{ mm}$ ($A_j = 1 \times 10^{-5} \text{ m}^2$)
+* **Nozzle Exit Diameter ($D_j$):** $15 \text{ mm}$ ($A_j = 1 \times 10^{-5} \text{ m}^2$)
 * **Air Density ($\rho_{\text{air}}$):** $1.2 \text{ kg/m}^3$
 * **Volumetric Flow Rate ($\dot{Q}$):** $320 \text{ L/min} = 0.005738 \text{ m}^3/\text{s}$
-* **Jet Exit Velocity ($v_j$):** $1 \text{ m/s}$
-* **Mass Flow Rate ($\dot{m}$):** $1 \times 10^{-5} \text{ kg/s}$
+* **Jet Exit Velocity ($v_j$):** $30.18 \text{ m/s}$
+* **Mass Flow Rate ($\dot{m}$):** $0.0064 \text{ kg/s}$
 * **Spring Constant ($k$):** $1 \text{ N/m}$
 
 ### Summary Data Table:
@@ -80,9 +80,9 @@ Students should use this table to fill in their experimental results
 
 | Case | Target Geometry | Deflection Angle ($\theta$) | $(1 - \cos\theta)$ | Theoretical Force ($F_{\text{th}}$) | Measured Compression ($\Delta z$) | Experimental Force ($F_{\text{exp}}$) | Percent Error (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Flat Plate | 90° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
-| 2 | Angled Plate | 45° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
-| 3 | Hemispherical Cup | 180° | ___ | ___ mN | ___ mm | ___ mN | ___ % |
+| 1 | Flat Plate | 90° | 1.000 | ___ mN | ___ mm | ___ mN | ___ % |
+| 2 | Angled Plate | 45° | 0.293 | ___ mN | ___ mm | ___ mN | ___ % |
+| 3 | Hemispherical Cup | 180° | 2.000 | ___ mN | ___ mm | ___ mN | ___ % |
 
 ***
 
