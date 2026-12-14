@@ -182,5 +182,7 @@ This project demonstrates the Coanda Effect and aerodynamic jet levitation throu
 
 ### References
 Çengel, Y. A., & Cimbala, J. M. (2018). *Fluid Mechanics: Fundamentals and Applications* (4th ed.). McGraw-Hill Education.  
-Fox, R. W., McDonald, A. T., & Mitchell, J. W. (2020). *Fox and McDonald's Introduction to Fluid Mechanics* (10th ed.). Wiley.  
-Tritton, D. J. (1988). *Physical Fluid Dynamics* (2nd ed.). Oxford University Press.  
+
+Texas A&M Demonstration: https://youtu.be/KD5A4wVH7Uk?si=wzD2SCSxpp2_AAuu 
+
+NASA Bernoulli: https://www.nasa.gov/wp-content/uploads/2023/06/bernoullis-principle-k-4-02-09-17-508.pdf
