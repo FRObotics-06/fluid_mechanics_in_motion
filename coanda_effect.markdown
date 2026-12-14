@@ -1,4 +1,4 @@
-## Fluid Dynamics: Coanda Effect and Bernoulli's Equation
+# Fluid Dynamics: Coanda Effect and Bernoulli's Equation
 
 ***
 
