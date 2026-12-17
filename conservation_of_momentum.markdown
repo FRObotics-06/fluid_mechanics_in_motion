@@ -4,7 +4,7 @@
 
 | Control Volume Theory | Jet Impact Apparatus |
 | :------------------: | :------------------: |
-| The Conservation of Linear Momentum is a foundational principle of fluid dynamics. Derived from Newton's Second Law ($\vec{F} = \frac{d\vec{p}}{dt}$), this expresses linear momentum conservation for a steady, 1D control volume as fluid impacts a target surface and deflects. | *(Apparatus Diagram / Photo)* |
+| The Conservation of Linear Momentum is a foundational principle of fluid dynamics. Derived from Newton's Second Law ($\vec{F} = \frac{d\vec{p}}{dt}$), this expresses linear momentum conservation for a steady, 1D control volume as fluid impacts a target surface and deflects. | <img src="Conservation_of_Momentum_Apparatus.png" width="100"><br> |
 
 ***
 
