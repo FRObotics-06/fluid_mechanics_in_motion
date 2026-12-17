@@ -4,7 +4,7 @@
 
 | Coanda Effect & Barnoulli | Our Levitation Apparatus |
 | :----------------------------: | :----------------------: |
-| The Coanda Effect describes the physical tendency of a moving fluid jet to stay attached to and follow the contour of a nearby curved surface rather than continuing in a straight line. When a lightweight sphere is placed in an upward air jet, velocity differences around the ball create static pressure differences governed by Bernoulli's equation, trapping the sphere stably in mid-air. | *(Apparatus Diagram / Photo)* |
+| The Coanda Effect describes the physical tendency of a moving fluid jet to stay attached to and follow the contour of a nearby curved surface rather than continuing in a straight line. When a lightweight sphere is placed in an upward air jet, velocity differences around the ball create static pressure differences governed by Bernoulli's equation, trapping the sphere stably in mid-air. | <img src="Floating_PingPong_Ball.png" width="100"><br> |
 
 ***
 
